@@ -72,7 +72,7 @@ Proposes 3 inline commit messages from the current diff.
 
 #### `/rocket:pr-writer`
 
-Proposes a structured, product-focused PR description organised by topic, ready to copy-paste. Capped at 1-3 topics and ~30 lines.
+Proposes a self-contained PR description a non-technical reader can follow: `What` (the situation a user met, the change in one sentence), a `Behavior` table (case, before, after — changed cases in bold, neighbouring cases marked unchanged), `Implementation` (one bullet per part, an `Unchanged:` line), optional `Related:` links. A caller may supply `RELATED:` links and a `PROOF:` image (a before/after section).
 
 - `/rocket:pr-writer`
 - `/rocket:pr-writer rebase` — same commit picker as commit-writer.
